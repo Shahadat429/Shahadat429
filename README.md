@@ -38,20 +38,24 @@
 
 ## 📌 Featured Projects
 
-### 🧳 [Travel Planner](https://github.com/Shahadat429/travel-planner)
-Full-stack trip planning app with user authentication and a PostgreSQL database.
-
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Auth.js`
 
 ### 🛒 [Grocery E-Commerce Website](https://github.com/Shahadat429/grocery-e-commerce-website)
 Online grocery store with product browsing and a shopping cart.
 
 `JavaScript`
 
+
 ### 📝 [Notes Taking Web](https://github.com/Shahadat429/Notes-taking-web)
 Web app for creating, editing and organizing notes.
 
 `JavaScript`
+
+
+### 🧳 [Travel Planner](https://github.com/Shahadat429/travel-planner)
+Full-stack trip planning app with user authentication and a PostgreSQL database.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Auth.js`
+
 
 ---
 
